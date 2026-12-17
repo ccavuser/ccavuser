@@ -18,10 +18,10 @@
 ## `> whoami`
 
 ```yaml
-name:       ccavuser
+name:       Çağan Yiğit Çavuşer
 department: Management Information Systems (YBS)
 field:      Cybersecurity — web & network penetration testing
-training:   Siber Vatan — 19 modules completed
+training:   Siber Vatan — TryHackMe
 ```
 
 I'm a Management Information Systems student moving deeper into **cybersecurity** every day.
