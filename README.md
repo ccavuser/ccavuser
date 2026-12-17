@@ -1,10 +1,9 @@
-<img width="1000" height="320" alt="banner-preview_1" src="https://github.com/user-attachments/assets/556d1e4d-e4b3-45b9-8649-8caef3c10d5a" />
+<img width="1000" height="320" alt="banner" src="https://github.com/user-attachments/assets/3f2c4ef4-ee0a-49cc-983b-31d2ac91e28f" />
 <p align="right">
-  <b>🇬🇧 English</b> &nbsp;|&nbsp; <a href="https://github.com/ccavuser/ccavuser/blob/main/README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=600&lines=Management+Information+Systems+Student;Offensive+%26+Defensive+Security+Learner;Breaking+things+to+understand+them;Guitarist+in+a+Turkish+rock+band" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=600&lines=Management+Information+Systems+Student;Offensive+%26+Defensive+Security+Learner;Breaking+things+to+understand+them;Siber+Vatan%3A+19%2F19+modules+completed" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -23,7 +22,6 @@ name:       ccavuser
 department: Management Information Systems (YBS)
 field:      Cybersecurity — web & network penetration testing
 training:   Siber Vatan — 19 modules completed
-off_hours:  Guitar solos & live shows with my band (Turkish rock)
 ```
 
 I'm a Management Information Systems student moving deeper into **cybersecurity** every day.
@@ -103,10 +101,6 @@ and writing down what I learn.
 
 ## `> tail progress.log`
 
-<p>
-  <img src="https://img.shields.io/badge/Siber_Vatan_training-100%25_complete-39d353?style=flat-square&labelColor=0d1117"/>
-</p>
-
 ```diff
 # Foundations
 + [done]  Linux Fundamentals
@@ -158,16 +152,5 @@ and writing down what I learn.
 
 ---
 
-## `> contact --me`
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353"/></a>
-  <a href="https://www.instagram.com/YOUR-INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=39d353"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353"/></a>
-</p>
-
-> On Instagram I share guitar solos and short videos about what I'm learning in cybersecurity.
-
 <p align="center">
-  <img src="https://img.shields.io/badge/%24_exit-0-39d353?style=flat-square&labelColor=0d1117"/>
 </p>
